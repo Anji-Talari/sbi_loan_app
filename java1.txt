@@ -1,10 +1,9 @@
 class Lakshmi{
  public static void main(){
 System.out.println("welcome to the world");
-<<<<<<< HEAD
+
 String name="aa";
-=======
+
 int x=10;
->>>>>>> 1eb017606c136e1c29b60c8a2249c06932db6885
 }
 }
