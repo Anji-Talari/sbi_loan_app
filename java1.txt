@@ -6,4 +6,8 @@ String name="aa";
 
 int x=10;
 }
+//main
+public void add(){
+
+}
 }
